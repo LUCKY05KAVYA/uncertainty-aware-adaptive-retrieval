@@ -1,0 +1,95 @@
+{
+  "always_rrf": {
+    "ndcg": 0.6841073080379894,
+    "recall": 0.8058888888888889,
+    "mrr": 0.650526455026455,
+    "rerank_fraction": 0.0,
+    "mean_component_seconds": 0.03496645435999975
+  },
+  "always_rerank": {
+    "ndcg": 0.6858900698113467,
+    "recall": 0.8112777777777778,
+    "mrr": 0.656616402116402,
+    "rerank_fraction": 1.0,
+    "mean_component_seconds": 0.24923952453000103
+  },
+  "adaptive_0.01": {
+    "ndcg": 0.6858900698113467,
+    "recall": 0.8112777777777778,
+    "mrr": 0.656616402116402,
+    "rerank_fraction": 1.0,
+    "mean_component_seconds": 0.24923952453000103,
+    "validation_threshold": -1.0
+  },
+  "adaptive_0.05": {
+    "ndcg": 0.6915472459023846,
+    "recall": 0.8137777777777777,
+    "mrr": 0.6628862433862435,
+    "rerank_fraction": 0.6,
+    "mean_component_seconds": 0.16341634568000038,
+    "validation_threshold": 0.0
+  },
+  "adaptive_0.1": {
+    "ndcg": 0.6920017458300778,
+    "recall": 0.8092222222222222,
+    "mrr": 0.6599391534391533,
+    "rerank_fraction": 0.11666666666666667,
+    "mean_component_seconds": 0.059851691776666674,
+    "validation_threshold": 0.1
+  },
+  "uncertainty_0.01": {
+    "ndcg": 0.6933200873833024,
+    "recall": 0.8179444444444445,
+    "mrr": 0.6649497354497355,
+    "rerank_fraction": 0.92,
+    "mean_component_seconds": 0.23243652252666758,
+    "beta": 0.5,
+    "threshold": 0.0
+  },
+  "random_matched_0.01": {
+    "ndcg": 0.685596558191844,
+    "recall": 0.8107455555555555,
+    "mrr": 0.6560773544973544,
+    "rerank_fraction": 0.9200000000000002,
+    "mean_component_seconds": 0.2320831300482676
+  },
+  "uncertainty_0.05": {
+    "ndcg": 0.6911806953145031,
+    "recall": 0.8090555555555554,
+    "mrr": 0.6609100529100529,
+    "rerank_fraction": 0.36,
+    "mean_component_seconds": 0.1123313138100004,
+    "beta": 1.0,
+    "threshold": 0.2
+  },
+  "random_matched_0.05": {
+    "ndcg": 0.684261858610761,
+    "recall": 0.8084811111111111,
+    "mrr": 0.6520762301587301,
+    "rerank_fraction": 0.35999999999999993,
+    "mean_component_seconds": 0.11220792667916685
+  },
+  "uncertainty_0.1": {
+    "ndcg": 0.6911806953145031,
+    "recall": 0.8090555555555554,
+    "mrr": 0.6609100529100529,
+    "rerank_fraction": 0.36,
+    "mean_component_seconds": 0.1123313138100004,
+    "beta": 1.0,
+    "threshold": 0.2
+  },
+  "random_matched_0.1": {
+    "ndcg": 0.6846381584959943,
+    "recall": 0.8076877777777776,
+    "mrr": 0.6526716798941798,
+    "rerank_fraction": 0.35999999999999993,
+    "mean_component_seconds": 0.1122585573495002
+  },
+  "protocol": {
+    "fit_queries": 606,
+    "validation_queries": 203,
+    "test_queries": 300,
+    "seed": 42,
+    "cost_note": "component timings exclude router inference; rerank fraction is compute proxy; all methods executed offline"
+  }
+}

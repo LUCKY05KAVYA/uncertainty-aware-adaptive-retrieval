@@ -1,0 +1,218 @@
+{
+  "catalogue_products": 8819,
+  "text_embedding_dimensions": 384,
+  "visual_embedding_dimensions": 512,
+  "image_coverage_percent": 100,
+  "labelled_ranking_pairs": 2029,
+  "ranking_queries": 617,
+  "best_fusion": {
+    "Method": "Validation_tuned_fusion",
+    "NDCG@10": 0.901113586958524,
+    "Top1_relevance": 2.2360248447204967,
+    "Exact_MRR": 0.7044513457556936
+  },
+  "best_integrated": {
+    "Method": "Always_rerank",
+    "NDCG@10": 0.9124716376927576,
+    "Rerank_percent": 100.0,
+    "Queries_reranked": 161.0,
+    "Cross_encoder_pairs": 506.0,
+    "Beta": NaN,
+    "Threshold": NaN
+  },
+  "fusion_results": [
+    {
+      "Method": "Text_only",
+      "NDCG@10": 0.9000027257742024,
+      "Top1_relevance": 2.2236024844720497,
+      "Exact_MRR": 0.7008281573498965
+    },
+    {
+      "Method": "Visual_only",
+      "NDCG@10": 0.8876971400765276,
+      "Top1_relevance": 2.1677018633540373,
+      "Exact_MRR": 0.6463324460218869
+    },
+    {
+      "Method": "Fixed_fusion_50_50",
+      "NDCG@10": 0.8976575605180146,
+      "Top1_relevance": 2.229813664596273,
+      "Exact_MRR": 0.6829192546583851
+    },
+    {
+      "Method": "Validation_tuned_fusion",
+      "NDCG@10": 0.901113586958524,
+      "Top1_relevance": 2.2360248447204967,
+      "Exact_MRR": 0.7044513457556936
+    },
+    {
+      "Method": "Learned_adaptive_fusion",
+      "NDCG@10": 0.9003901834949908,
+      "Top1_relevance": 2.229813664596273,
+      "Exact_MRR": 0.6946169772256728
+    }
+  ],
+  "integrated_results": [
+    {
+      "Method": "Never_rerank",
+      "NDCG@10": 0.9003901834949908,
+      "Rerank_percent": 0.0,
+      "Queries_reranked": 0.0,
+      "Cross_encoder_pairs": 0.0,
+      "Beta": NaN,
+      "Threshold": NaN
+    },
+    {
+      "Method": "Always_rerank",
+      "NDCG@10": 0.9124716376927576,
+      "Rerank_percent": 100.0,
+      "Queries_reranked": 161.0,
+      "Cross_encoder_pairs": 506.0,
+      "Beta": NaN,
+      "Threshold": NaN
+    },
+    {
+      "Method": "Adaptive_0.01",
+      "NDCG@10": 0.9124716376927576,
+      "Rerank_percent": 100.0,
+      "Queries_reranked": 161.0,
+      "Cross_encoder_pairs": 506.0,
+      "Beta": 0.0,
+      "Threshold": -1.0
+    },
+    {
+      "Method": "Uncertainty_0.01",
+      "NDCG@10": 0.9096381033685028,
+      "Rerank_percent": 98.13664596273291,
+      "Queries_reranked": 158.0,
+      "Cross_encoder_pairs": 500.0,
+      "Beta": 2.0,
+      "Threshold": 0.05
+    },
+    {
+      "Method": "Random_matched_0.01",
+      "NDCG@10": 0.9122443762932024,
+      "Rerank_percent": 98.13664596273291,
+      "Queries_reranked": 158.0,
+      "Cross_encoder_pairs": 496.447,
+      "Beta": NaN,
+      "Threshold": NaN
+    },
+    {
+      "Method": "Adaptive_0.05",
+      "NDCG@10": 0.9003901834949908,
+      "Rerank_percent": 0.6211180124223602,
+      "Queries_reranked": 1.0,
+      "Cross_encoder_pairs": 2.0,
+      "Beta": 0.0,
+      "Threshold": 0.05
+    },
+    {
+      "Method": "Uncertainty_0.05",
+      "NDCG@10": 0.9003901834949908,
+      "Rerank_percent": 0.6211180124223602,
+      "Queries_reranked": 1.0,
+      "Cross_encoder_pairs": 2.0,
+      "Beta": 0.0,
+      "Threshold": 0.05
+    },
+    {
+      "Method": "Random_matched_0.05",
+      "NDCG@10": 0.9004902753999583,
+      "Rerank_percent": 0.6211180124223604,
+      "Queries_reranked": 1.0,
+      "Cross_encoder_pairs": 3.171,
+      "Beta": NaN,
+      "Threshold": NaN
+    },
+    {
+      "Method": "Adaptive_0.1",
+      "NDCG@10": 0.9003901834949908,
+      "Rerank_percent": 0.6211180124223602,
+      "Queries_reranked": 1.0,
+      "Cross_encoder_pairs": 2.0,
+      "Beta": 0.0,
+      "Threshold": 0.05
+    },
+    {
+      "Method": "Uncertainty_0.1",
+      "NDCG@10": 0.9003901834949908,
+      "Rerank_percent": 0.6211180124223602,
+      "Queries_reranked": 1.0,
+      "Cross_encoder_pairs": 2.0,
+      "Beta": 0.0,
+      "Threshold": 0.05
+    },
+    {
+      "Method": "Random_matched_0.1",
+      "NDCG@10": 0.9004886731028303,
+      "Rerank_percent": 0.6211180124223604,
+      "Queries_reranked": 1.0,
+      "Cross_encoder_pairs": 3.192,
+      "Beta": NaN,
+      "Threshold": NaN
+    }
+  ],
+  "statistical_results": [
+    {
+      "Baseline": "Text_only",
+      "Proposed_NDCG": 0.9003901834949908,
+      "Baseline_NDCG": 0.9000027257742024,
+      "Absolute_gain": 0.0003874577207884,
+      "Relative_gain_percent": 0.0430507274803115,
+      "CI_lower": -0.0097813698767894,
+      "CI_upper": 0.0108913885655313,
+      "P_value": 0.8937484971128911,
+      "Win_percent": 12.422360248447204,
+      "Tie_percent": 77.63975155279503,
+      "Loss_percent": 9.937888198757763,
+      "Adjusted_P_value": 1.0,
+      "Significant": false
+    },
+    {
+      "Baseline": "Visual_only",
+      "Proposed_NDCG": 0.9003901834949908,
+      "Baseline_NDCG": 0.8876971400765276,
+      "Absolute_gain": 0.0126930434184632,
+      "Relative_gain_percent": 1.4298844555665695,
+      "CI_lower": -0.0067607673510066,
+      "CI_upper": 0.0327347582243311,
+      "P_value": 0.2022575134890861,
+      "Win_percent": 30.434782608695656,
+      "Tie_percent": 47.82608695652174,
+      "Loss_percent": 21.73913043478261,
+      "Adjusted_P_value": 0.8090300539563446,
+      "Significant": false
+    },
+    {
+      "Baseline": "Fixed_fusion_50_50",
+      "Proposed_NDCG": 0.9003901834949908,
+      "Baseline_NDCG": 0.8976575605180146,
+      "Absolute_gain": 0.0027326229769762,
+      "Relative_gain_percent": 0.3044170847733169,
+      "CI_lower": -0.0097772388500826,
+      "CI_upper": 0.0152995217210155,
+      "P_value": 0.5116070196867369,
+      "Win_percent": 13.664596273291924,
+      "Tie_percent": 77.01863354037268,
+      "Loss_percent": 9.316770186335404,
+      "Adjusted_P_value": 1.0,
+      "Significant": false
+    },
+    {
+      "Baseline": "Validation_tuned_fusion",
+      "Proposed_NDCG": 0.9003901834949908,
+      "Baseline_NDCG": 0.901113586958524,
+      "Absolute_gain": -0.0007234034635335,
+      "Relative_gain_percent": -0.0802788321031957,
+      "CI_lower": -0.0105244088544723,
+      "CI_upper": 0.0091313365712323,
+      "P_value": 0.7730693379315506,
+      "Win_percent": 8.695652173913043,
+      "Tie_percent": 83.22981366459628,
+      "Loss_percent": 8.074534161490684,
+      "Adjusted_P_value": 1.0,
+      "Significant": false
+    }
+  ]
+}

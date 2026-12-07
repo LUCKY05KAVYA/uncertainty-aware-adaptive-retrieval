@@ -1,0 +1,13 @@
+.env
+.env.*
+__pycache__/
+.ipynb_checkpoints/
+*.zip
+*.parquet
+*.npy
+*.pt
+*.joblib
+data.csv
+products_cleaned.csv
+product_images/
+datasets/

@@ -1,0 +1,11 @@
+candidate_group,method,mean,count
+Larger candidate pool,Fixed_fusion_50_50,0.9110121304704842,46
+Larger candidate pool,Learned_adaptive_fusion,0.9081759981641568,46
+Larger candidate pool,Text_only,0.9125657521015988,46
+Larger candidate pool,Validation_tuned_fusion,0.9117286340465564,46
+Larger candidate pool,Visual_only,0.897916770882561,46
+Small candidate pool,Fixed_fusion_50_50,0.8923157325370268,115
+Small candidate pool,Learned_adaptive_fusion,0.8972758576273243,115
+Small candidate pool,Text_only,0.8949775152432438,115
+Small candidate pool,Validation_tuned_fusion,0.8968675681233115,115
+Small candidate pool,Visual_only,0.8836092877541141,115

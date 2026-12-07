@@ -1,0 +1,8 @@
+beir
+sentence-transformers
+rank-bm25
+numpy
+
+scikit-learn
+
+scipy

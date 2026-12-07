@@ -1,0 +1,32 @@
+{
+  "python": "3.13.18",
+  "pytorch": "2.14.1+cpu",
+  "numpy": "2.4.6",
+  "scikit_learn": "1.6.1",
+  "sentence_transformers": "5.7.0",
+  "device": "cpu",
+  "gpu": null,
+  "cpu": "x86_64",
+  "queries": 161,
+  "repeats": 3,
+  "cross_encoder_weight": 0.8,
+  "beta": 2.0,
+  "threshold": 0.2,
+  "online_offline_agreement": 1.0,
+  "benchmark_scope": "Online ranking over supplied judged candidate pools",
+  "includes": [
+    "MiniLM query encoding",
+    "CLIP query encoding",
+    "Multimodal similarity",
+    "Adaptive fusion inference",
+    "Router inference",
+    "Conditional cross-encoder inference",
+    "Candidate sorting"
+  ],
+  "excludes": [
+    "Product image downloading",
+    "Product embedding generation",
+    "Full-catalogue candidate retrieval",
+    "Network latency"
+  ]
+}

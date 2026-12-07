@@ -1,0 +1,11 @@
+query_type,method,mean,count
+Other query,Fixed_fusion_50_50,0.8948427031925378,147
+Other query,Learned_adaptive_fusion,0.8996482760150174,147
+Other query,Text_only,0.8982307957859439,147
+Other query,Validation_tuned_fusion,0.8981989729274449,147
+Other query,Visual_only,0.8859314207414514,147
+Visual attribute query,Fixed_fusion_50_50,0.9272135624355203,14
+Visual attribute query,Learned_adaptive_fusion,0.9081802120347123,14
+Visual attribute query,Text_only,0.9186079906509167,14
+Visual attribute query,Validation_tuned_fusion,0.9317170342848594,14
+Visual attribute query,Visual_only,0.9062371930948272,14

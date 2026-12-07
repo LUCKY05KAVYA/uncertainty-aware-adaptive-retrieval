@@ -1,0 +1,7 @@
+method,beta,threshold
+Adaptive_0.01,0,-1.0
+Uncertainty_0.01,2,0.1
+Adaptive_0.05,0,0.1
+Uncertainty_0.05,2,0.2
+Adaptive_0.1,0,0.1
+Uncertainty_0.1,1,0.2

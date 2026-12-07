@@ -1,0 +1,15 @@
+beir
+sentence-transformers
+rank-bm25
+numpy
+pandas
+scikit-learn
+scipy
+pyarrow
+joblib
+torch
+transformers
+Pillow
+requests
+tqdm
+matplotlib
