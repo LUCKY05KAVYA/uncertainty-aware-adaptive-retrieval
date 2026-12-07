@@ -1,4 +1,4 @@
-# Learning When to Rerank
+# Learning When to Rerank 
 
 ### An Empirical Study of Uncertainty-Aware Adaptive Retrieval and Multimodal Fusion
 
